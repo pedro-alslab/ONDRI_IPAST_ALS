@@ -26,16 +26,6 @@ The scripts read the input files from `data/` (or from the folder given in the e
 - `OND01_ALS_02_CLIN_ALSFRSR_2019FEB25_DATA.csv`
 - `OND01_ALS_CV_CLIN_CONMED_ANNOTATED_2021FEB03_DATA.csv`
 
-## Running the analysis
-
-From the repository root:
-
-```sh
-Rscript run_all.R
-```
-
-Results are written to `output/tables/` and `output/figures/`.
-
 ## Scripts
 
 | Script | Output |
